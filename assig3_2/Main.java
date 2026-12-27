@@ -32,4 +32,3 @@ public class Main {
         }
     }
 }
-```[cite: 4, 5]
