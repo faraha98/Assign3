@@ -1,4 +1,5 @@
-
+//Toqa abu amar , 215611385
+//Farah Alhwagrh , 215348178
 public class Gamer implements Runnable {
     private int goodFlipsCounter = 0;
     private final GamePlay game;
