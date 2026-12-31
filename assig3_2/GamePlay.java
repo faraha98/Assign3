@@ -1,3 +1,6 @@
+//Toqa abu amar , 215611385
+//Farah Alhwagrh , 215348178
+
 import java.util.Random;
 
 public class GamePlay {
